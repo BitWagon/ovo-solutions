@@ -1,0 +1,834 @@
+
+/* =========================================
+   EVERGREEN - GAS SOLUTIONS PAGE
+   Green / White / Dark Forest Theme
+========================================= */
+
+.gas-page {
+  --gas-green: #087f55;
+  --gas-dark: #10291f;
+  --gas-deep: #0b2018;
+  --gas-light: #e7f2eb;
+  --gas-mint: #bce8cf;
+  --gas-text: #263b32;
+  --gas-muted: #718078;
+  --gas-white: #ffffff;
+
+  background: #ffffff;
+  color: var(--gas-text);
+  overflow: hidden;
+}
+
+.gas-page *,
+.gas-page *::before,
+.gas-page *::after {
+  box-sizing: border-box;
+}
+
+.gas-container {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.gas-section {
+  padding: 115px 0;
+}
+
+.gas-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--gas-green);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.gas-eyebrow > span {
+  display: inline-block;
+  width: 35px;
+  height: 1px;
+  background: currentColor;
+}
+
+.gas-page h2 {
+  margin: 22px 0;
+  font-size: clamp(38px, 5vw, 66px);
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -2.8px;
+}
+
+.gas-page h2 span {
+  display: block;
+  color: var(--gas-green);
+}
+
+.gas-page p {
+  line-height: 1.85;
+}
+
+/* HERO */
+
+.gas-hero {
+  position: relative;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  background:
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85")
+    center 55% / cover no-repeat;
+  color: white;
+}
+
+.gas-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 31, 22, 0.94) 0%,
+      rgba(8, 31, 22, 0.78) 48%,
+      rgba(8, 31, 22, 0.15) 100%
+    );
+}
+
+.gas-hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 65px;
+  padding-bottom: 85px;
+  animation: gasHeroReveal 1s ease both;
+}
+
+.gas-hero-eyebrow {
+  color: #c1e8d1;
+}
+
+.gas-hero h1 {
+  max-width: 900px;
+  margin: 34px 0 25px;
+  font-size: clamp(55px, 7.5vw, 100px);
+  line-height: 0.99;
+  letter-spacing: -5px;
+  font-weight: 650;
+}
+
+.gas-hero h1 span {
+  color: var(--gas-mint);
+}
+
+.gas-hero-content > p {
+  max-width: 610px;
+  color: rgba(255,255,255,0.84);
+  font-size: 17px;
+}
+
+.gas-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.gas-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  min-height: 57px;
+  padding: 0 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.gas-button:hover {
+  transform: translateY(-4px);
+}
+
+.gas-button-light {
+  background: white;
+  color: var(--gas-dark);
+}
+
+.gas-button-light:hover {
+  background: var(--gas-mint);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.16);
+}
+
+.gas-text-link {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gas-text-link span,
+.gas-button span {
+  font-size: 16px;
+}
+
+.gas-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 65px;
+  color: rgba(255,255,255,0.72);
+  font-size: 12px;
+}
+
+.gas-note-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #a6e8be;
+  box-shadow: 0 0 0 5px rgba(166,232,190,0.14);
+}
+
+.gas-hero-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 5%;
+  border-top: 1px solid rgba(255,255,255,0.23);
+  color: rgba(255,255,255,0.8);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* INTRODUCTION */
+
+.gas-intro {
+  background: #ffffff;
+}
+
+.gas-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.gas-intro h2 {
+  max-width: 580px;
+}
+
+.gas-intro-copy p {
+  color: var(--gas-muted);
+  font-size: 15px;
+  margin: 0 0 18px;
+}
+
+.gas-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+  color: var(--gas-green);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gas-green);
+  padding-bottom: 9px;
+  transition: gap 0.3s ease;
+}
+
+.gas-inline-link:hover {
+  gap: 22px;
+}
+
+/* BENEFITS */
+
+.gas-benefits {
+  background: #f2f7f3;
+}
+
+.gas-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+.gas-section-heading h2 {
+  max-width: 700px;
+  margin-bottom: 0;
+}
+
+.gas-section-heading > p {
+  max-width: 320px;
+  color: var(--gas-muted);
+  font-size: 14px;
+}
+
+.gas-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.gas-benefit-card {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px;
+  border-radius: 14px;
+  background: white;
+  border: 1px solid #e7eee8;
+  overflow: hidden;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.gas-benefit-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 20px 45px rgba(17,55,36,0.09);
+}
+
+.gas-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--gas-muted);
+  font-size: 12px;
+}
+
+.gas-card-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gas-light);
+  color: var(--gas-green);
+  font-size: 27px;
+}
+
+.gas-benefit-card h3 {
+  margin: 0 0 13px;
+  color: var(--gas-dark);
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+}
+
+.gas-benefit-card p {
+  max-width: 310px;
+  margin: 0;
+  color: var(--gas-muted);
+  font-size: 13px;
+}
+
+.gas-card-decoration {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+  color: var(--gas-green);
+  opacity: 0;
+  transform: translate(-5px, 5px);
+  transition: all 0.3s ease;
+}
+
+.gas-benefit-card:hover .gas-card-decoration {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* FEATURE */
+
+.gas-feature {
+  background: white;
+}
+
+.gas-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.gas-feature-image {
+  position: relative;
+  min-height: 610px;
+  border-radius: 15px;
+  overflow: hidden;
+  background:
+    linear-gradient(0deg, rgba(9,35,24,0.75), transparent 55%),
+    url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85")
+    center / cover no-repeat;
+  transition: background-size 0.5s ease;
+}
+
+.gas-image-caption {
+  position: absolute;
+  bottom: 32px;
+  left: 32px;
+  right: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: white;
+}
+
+.gas-image-caption span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #c5efd3;
+}
+
+.gas-image-caption strong {
+  max-width: 370px;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.gas-feature-content > p {
+  margin: 25px 0;
+  color: var(--gas-muted);
+  font-size: 14px;
+}
+
+.gas-feature-points {
+  margin: 30px 0;
+}
+
+.gas-feature-points > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e8eee9;
+}
+
+.gas-feature-points > div > span {
+  color: var(--gas-green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.gas-feature-points p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.gas-button-green {
+  background: var(--gas-green);
+  color: white;
+}
+
+.gas-button-green:hover {
+  background: var(--gas-dark);
+  box-shadow: 0 12px 25px rgba(8,127,85,0.2);
+}
+
+/* PROCESS */
+
+.gas-process {
+  background: #eaf3ec;
+}
+
+.gas-process-heading {
+  max-width: 750px;
+  margin-bottom: 65px;
+}
+
+.gas-process-heading h2 {
+  margin-bottom: 0;
+}
+
+.gas-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.gas-process-card {
+  position: relative;
+  padding: 30px 0;
+}
+
+.gas-process-number {
+  display: block;
+  color: var(--gas-green);
+  font-size: 47px;
+  font-weight: 500;
+  letter-spacing: -2px;
+}
+
+.gas-process-line {
+  height: 1px;
+  margin: 25px 0;
+  background: #bfd4c4;
+}
+
+.gas-process-card h3 {
+  margin: 0 0 14px;
+  font-size: 22px;
+  color: var(--gas-dark);
+}
+
+.gas-process-card p {
+  max-width: 340px;
+  margin: 0;
+  color: var(--gas-muted);
+  font-size: 13px;
+}
+
+/* SUSTAINABILITY */
+
+.gas-sustainability {
+  background: var(--gas-dark);
+  color: white;
+}
+
+.gas-sustainability-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.gas-light-eyebrow {
+  color: #a8e4be;
+}
+
+.gas-sustainability h2 {
+  max-width: 700px;
+  margin-top: 28px;
+}
+
+.gas-sustainability h2 span {
+  color: #a8e4be;
+}
+
+.gas-sustainability-inner > div:first-child > p {
+  max-width: 550px;
+  margin: 25px 0 30px;
+  color: rgba(255,255,255,0.7);
+  font-size: 14px;
+}
+
+.gas-sustainability-mark {
+  width: 230px;
+  height: 230px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(190,232,207,0.3);
+  border-radius: 50%;
+  color: #bce8cf;
+}
+
+.gas-sustainability-mark > span {
+  font-size: 110px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1;
+}
+
+.gas-sustainability-mark small {
+  margin-top: 10px;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+/* FAQ */
+
+.gas-faq {
+  background: #ffffff;
+}
+
+.gas-faq-grid {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 100px;
+  align-items: start;
+}
+
+.gas-faq-intro > p {
+  color: var(--gas-muted);
+  font-size: 14px;
+}
+
+.gas-faq-list {
+  border-top: 1px solid #e4ebe5;
+}
+
+.gas-faq-item {
+  border-bottom: 1px solid #e4ebe5;
+}
+
+.gas-faq-item summary {
+  min-height: 83px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.gas-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.gas-faq-index {
+  color: var(--gas-green);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.gas-faq-item summary strong {
+  flex: 1;
+  color: var(--gas-dark);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.gas-faq-toggle {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gas-light);
+  color: var(--gas-green);
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.gas-faq-item[open] .gas-faq-toggle {
+  transform: rotate(45deg);
+}
+
+.gas-faq-item > p {
+  padding: 0 45px 22px;
+  margin: 0;
+  color: var(--gas-muted);
+  font-size: 13px;
+  animation: gasFadeIn 0.35s ease;
+}
+
+/* FINAL CTA */
+
+.gas-final-cta {
+  padding: 85px 0;
+  background: var(--gas-green);
+  color: white;
+}
+
+.gas-final-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.gas-final-cta h2 {
+  max-width: 720px;
+}
+
+.gas-final-cta h2 span {
+  color: #c6efd3;
+}
+
+.gas-final-cta p {
+  color: rgba(255,255,255,0.82);
+  font-size: 14px;
+}
+
+/* ANIMATIONS */
+
+@keyframes gasHeroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gasFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .gas-intro-grid,
+  .gas-feature-grid,
+  .gas-faq-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+
+  .gas-feature-image {
+    min-height: 520px;
+  }
+
+  .gas-section-heading {
+    align-items: start;
+  }
+
+  .gas-sustainability-mark {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .gas-container {
+    width: calc(100% - 40px);
+  }
+
+  .gas-section {
+    padding: 75px 0;
+  }
+
+  .gas-hero {
+    min-height: 690px;
+    background-position: 60% center;
+  }
+
+  .gas-hero-overlay {
+    background: rgba(8,31,22,0.76);
+  }
+
+  .gas-hero-content {
+    padding-top: 55px;
+    padding-bottom: 85px;
+  }
+
+  .gas-hero h1 {
+    font-size: clamp(46px, 12vw, 68px);
+    letter-spacing: -2.8px;
+  }
+
+  .gas-hero-content > p {
+    font-size: 14px;
+  }
+
+  .gas-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .gas-hero-note {
+    margin-top: 45px;
+  }
+
+  .gas-page h2 {
+    font-size: clamp(37px, 10vw, 48px);
+    letter-spacing: -1.8px;
+  }
+
+  .gas-intro-grid,
+  .gas-feature-grid,
+  .gas-faq-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .gas-section-heading {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .gas-benefit-grid,
+  .gas-process-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .gas-benefit-card {
+    min-height: 290px;
+  }
+
+  .gas-feature-image {
+    min-height: 430px;
+  }
+
+  .gas-sustainability-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gas-sustainability-mark {
+    width: 150px;
+    height: 150px;
+  }
+
+  .gas-sustainability-mark > span {
+    font-size: 75px;
+  }
+
+  .gas-faq-item summary {
+    gap: 12px;
+    min-height: 80px;
+  }
+
+  .gas-faq-item summary strong {
+    font-size: 12px;
+  }
+
+  .gas-faq-item > p {
+    padding-left: 30px;
+    padding-right: 10px;
+  }
+
+  .gas-final-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gas-hero-bottom {
+    padding: 18px 22px;
+    font-size: 9px;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .gas-page *,
+  .gas-page *::before,
+  .gas-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

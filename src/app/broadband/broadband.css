@@ -1,0 +1,879 @@
+
+/* =========================================
+   EVERGREEN - BROADBAND SOLUTIONS
+   Professional green theme
+========================================= */
+
+.broadband-page {
+  --broadband-green: #087e55;
+  --broadband-dark: #10281e;
+  --broadband-mint: #dcefe5;
+  --broadband-light: #f4f8f5;
+  --broadband-text: #263a30;
+  --broadband-muted: #68776e;
+
+  background: #ffffff;
+  color: var(--broadband-text);
+  overflow: hidden;
+}
+
+.broadband-page * {
+  box-sizing: border-box;
+}
+
+.broadband-container {
+  width: min(1340px, calc(100% - 64px));
+  margin: 0 auto;
+}
+
+.broadband-section {
+  padding: 115px 0;
+}
+
+.broadband-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--broadband-green);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+  text-transform: uppercase;
+}
+
+.broadband-eyebrow > span {
+  width: 36px;
+  height: 1px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.broadband-light-eyebrow {
+  color: #c0ead2;
+}
+
+/* HERO */
+
+.broadband-hero {
+  min-height: 720px;
+  height: min(820px, calc(100svh - 150px));
+  position: relative;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  background: var(--broadband-dark);
+  color: white;
+}
+
+.broadband-hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=2200&q=90");
+  background-size: cover;
+  background-position: center;
+  animation: broadband-hero-zoom 15s ease-in-out infinite alternate;
+}
+
+.broadband-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 35, 25, 0.94) 0%,
+      rgba(8, 35, 25, 0.78) 48%,
+      rgba(8, 35, 25, 0.18) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8, 35, 25, 0.45),
+      transparent 50%
+    );
+}
+
+.broadband-hero-content {
+  padding-top: 45px;
+  padding-bottom: 65px;
+  animation: broadband-fade-up 1s ease both;
+}
+
+.broadband-hero h1 {
+  max-width: 1100px;
+  margin: 42px 0 25px;
+  color: white;
+  font-size: clamp(60px, 7.4vw, 108px);
+  font-weight: 750;
+  letter-spacing: -6px;
+  line-height: 1.02;
+}
+
+.broadband-hero h1 span {
+  color: #b8e8cd;
+}
+
+.broadband-hero-content > p {
+  max-width: 660px;
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.broadband-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.broadband-button {
+  min-height: 58px;
+  padding: 0 27px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.broadband-button span,
+.broadband-inline-link span {
+  transition: transform 0.3s ease;
+}
+
+.broadband-button:hover span,
+.broadband-inline-link:hover span {
+  transform: translate(4px, -4px);
+}
+
+.broadband-button-light {
+  color: var(--broadband-dark);
+  background: white;
+}
+
+.broadband-button-light:hover {
+  background: #c9edd7;
+  transform: translateY(-3px);
+}
+
+.broadband-text-link {
+  color: white;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.broadband-text-link span {
+  margin-left: 8px;
+}
+
+.broadband-hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 95px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* INTRO */
+
+.broadband-intro {
+  background: white;
+}
+
+.broadband-intro-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.broadband-intro h2,
+.broadband-section-heading h2,
+.broadband-feature-content h2,
+.broadband-faq-heading h2 {
+  margin: 25px 0 0;
+  color: var(--broadband-dark);
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 700;
+  letter-spacing: -3.2px;
+  line-height: 1.1;
+}
+
+.broadband-intro h2 span,
+.broadband-section-heading h2 span,
+.broadband-feature-content h2 span,
+.broadband-faq-heading h2 span {
+  color: var(--broadband-green);
+}
+
+.broadband-intro-copy p {
+  color: var(--broadband-muted);
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 20px;
+}
+
+.broadband-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  color: var(--broadband-green);
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+/* BENEFITS */
+
+.broadband-benefits {
+  background: var(--broadband-light);
+}
+
+.broadband-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+  margin-bottom: 55px;
+}
+
+.broadband-section-heading > p {
+  max-width: 370px;
+  margin-bottom: 5px;
+  color: var(--broadband-muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.broadband-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.broadband-benefit-card {
+  min-height: 405px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 14px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.broadband-benefit-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 22px 45px rgba(16, 40, 30, 0.12);
+}
+
+.broadband-green {
+  background: #087e55;
+  color: white;
+}
+
+.broadband-cream {
+  background: #eeeade;
+  color: var(--broadband-dark);
+}
+
+.broadband-mint {
+  background: #dcefe5;
+  color: var(--broadband-dark);
+}
+
+.broadband-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.broadband-card-icon {
+  font-size: 34px;
+}
+
+.broadband-card-content h3 {
+  margin: 0 0 17px;
+  font-size: 26px;
+  font-weight: 650;
+  letter-spacing: -1px;
+}
+
+.broadband-card-content p {
+  max-width: 310px;
+  margin: 0 0 25px;
+  font-size: 14px;
+  line-height: 1.9;
+  opacity: 0.85;
+}
+
+.broadband-card-content a {
+  display: inline-flex;
+  gap: 15px;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid currentColor;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+/* FEATURE */
+
+.broadband-feature {
+  background: #ffffff;
+}
+
+.broadband-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.broadband-feature-image {
+  min-height: 650px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background:
+    linear-gradient(0deg, rgba(9, 37, 25, 0.5), transparent 45%),
+    url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85")
+    center / cover;
+  transition: background-position 0.5s ease;
+}
+
+.broadband-feature-image:hover {
+  background-position: 54% center;
+}
+
+.broadband-image-label {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  right: 30px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.broadband-feature-content h2 {
+  margin-bottom: 25px;
+}
+
+.broadband-feature-content > p {
+  color: var(--broadband-muted);
+  font-size: 15px;
+  line-height: 1.95;
+}
+
+.broadband-feature-points {
+  margin: 35px 0;
+  border-top: 1px solid #e5ebe6;
+}
+
+.broadband-feature-points > div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 19px 0;
+  border-bottom: 1px solid #e5ebe6;
+}
+
+.broadband-feature-points span {
+  color: var(--broadband-green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.broadband-feature-points p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.broadband-button-green {
+  background: var(--broadband-green);
+  color: white;
+}
+
+.broadband-button-green:hover {
+  background: var(--broadband-dark);
+  transform: translateY(-3px);
+}
+
+/* CONNECTIVITY TYPES */
+
+.broadband-types {
+  background: var(--broadband-dark);
+  color: white;
+}
+
+.broadband-types-heading {
+  max-width: 750px;
+}
+
+.broadband-types-heading h2 {
+  margin: 25px 0;
+  color: white;
+  font-size: clamp(44px, 5vw, 70px);
+  letter-spacing: -3px;
+  line-height: 1.1;
+}
+
+.broadband-types-heading h2 span {
+  color: #b8e8cd;
+}
+
+.broadband-types-heading > p {
+  max-width: 530px;
+  color: #c3d0c8;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.broadband-types-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 65px;
+}
+
+.broadband-type-card {
+  min-height: 330px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.23);
+  border-radius: 12px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.broadband-type-card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-7px);
+}
+
+.broadband-type-number {
+  color: #b8e8cd;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.8px;
+}
+
+.broadband-type-icon {
+  margin: 30px 0 20px;
+  color: #b8e8cd;
+  font-size: 38px;
+}
+
+.broadband-type-card h3 {
+  margin: 0 0 15px;
+  color: white;
+  font-size: 24px;
+}
+
+.broadband-type-card p {
+  min-height: 85px;
+  color: #c3d0c8;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.broadband-type-card a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #b8e8cd;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* PROCESS */
+
+.broadband-process {
+  background: white;
+}
+
+.broadband-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 65px;
+}
+
+.broadband-process-grid article {
+  padding-top: 25px;
+  border-top: 1px solid #dce5de;
+}
+
+.broadband-process-grid article > span {
+  color: var(--broadband-green);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.broadband-process-line {
+  width: 45px;
+  height: 2px;
+  margin: 30px 0;
+  background: var(--broadband-green);
+}
+
+.broadband-process-grid h3 {
+  margin: 0 0 17px;
+  color: var(--broadband-dark);
+  font-size: 23px;
+  font-weight: 650;
+}
+
+.broadband-process-grid p {
+  max-width: 330px;
+  color: var(--broadband-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* FAQ */
+
+.broadband-faq {
+  background: var(--broadband-light);
+}
+
+.broadband-faq-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 100px;
+}
+
+.broadband-faq-heading h2 {
+  font-size: clamp(40px, 4.5vw, 60px);
+}
+
+.broadband-faq-heading > p {
+  max-width: 380px;
+  margin-top: 25px;
+  color: var(--broadband-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.broadband-faq-list {
+  border-top: 1px solid #dce5de;
+}
+
+.broadband-faq-item {
+  border-bottom: 1px solid #dce5de;
+}
+
+.broadband-faq-item > button {
+  width: 100%;
+  min-height: 82px;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--broadband-dark);
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.broadband-faq-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: white;
+  color: var(--broadband-green);
+  font-size: 23px;
+  transition: 0.3s ease;
+}
+
+.broadband-faq-active .broadband-faq-icon {
+  background: var(--broadband-green);
+  color: white;
+}
+
+.broadband-faq-answer {
+  padding: 0 45px 24px 0;
+  animation: broadband-fade-up 0.3s ease;
+}
+
+.broadband-faq-answer p {
+  margin: 0;
+  color: var(--broadband-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* FINAL CTA */
+
+.broadband-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 0;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(76, 169, 117, 0.28),
+      transparent 35%
+    ),
+    #087e55;
+  color: white;
+}
+
+.broadband-cta-inner {
+  text-align: center;
+}
+
+.broadband-cta .broadband-eyebrow {
+  justify-content: center;
+}
+
+.broadband-cta h2 {
+  max-width: 950px;
+  margin: 30px auto 20px;
+  color: white;
+  font-size: clamp(42px, 6vw, 78px);
+  font-weight: 700;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+.broadband-cta h2 span {
+  color: #b8e8cd;
+}
+
+.broadband-cta-inner > p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.broadband-cta-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.broadband-cta-secondary {
+  color: white;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.broadband-cta-secondary span {
+  margin-left: 8px;
+}
+
+/* ANIMATIONS */
+
+@keyframes broadband-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes broadband-hero-zoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.06);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .broadband-intro-grid,
+  .broadband-feature-grid,
+  .broadband-faq-grid {
+    gap: 55px;
+  }
+
+  .broadband-hero h1 {
+    font-size: clamp(60px, 9vw, 90px);
+    letter-spacing: -4px;
+  }
+
+  .broadband-benefit-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .broadband-container {
+    width: calc(100% - 40px);
+  }
+
+  .broadband-section {
+    padding: 80px 0;
+  }
+
+  .broadband-hero {
+    height: auto;
+    min-height: 720px;
+  }
+
+  .broadband-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(8, 35, 25, 0.92),
+      rgba(8, 35, 25, 0.6)
+    );
+  }
+
+  .broadband-hero h1 {
+    margin-top: 35px;
+    font-size: clamp(50px, 11vw, 78px);
+    letter-spacing: -3px;
+  }
+
+  .broadband-hero-content > p {
+    font-size: 16px;
+  }
+
+  .broadband-hero-bottom {
+    margin-top: 75px;
+    flex-wrap: wrap;
+    font-size: 9px;
+  }
+
+  .broadband-intro-grid,
+  .broadband-feature-grid,
+  .broadband-faq-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .broadband-section-heading {
+    display: block;
+  }
+
+  .broadband-section-heading > p {
+    margin-top: 25px;
+  }
+
+  .broadband-benefit-grid,
+  .broadband-types-grid,
+  .broadband-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .broadband-benefit-card {
+    min-height: 340px;
+  }
+
+  .broadband-feature-image {
+    min-height: 450px;
+  }
+
+  .broadband-type-card {
+    min-height: 300px;
+  }
+
+  .broadband-type-card p {
+    min-height: auto;
+  }
+
+  .broadband-cta {
+    padding: 85px 0;
+  }
+
+  .broadband-cta h2 {
+    letter-spacing: -2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .broadband-container {
+    width: calc(100% - 32px);
+  }
+
+  .broadband-hero {
+    min-height: 670px;
+  }
+
+  .broadband-hero h1 {
+    font-size: 49px;
+  }
+
+  .broadband-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .broadband-hero-bottom {
+    flex-direction: column;
+  }
+
+  .broadband-intro h2,
+  .broadband-section-heading h2,
+  .broadband-feature-content h2,
+  .broadband-faq-heading h2 {
+    font-size: 39px;
+    letter-spacing: -2px;
+  }
+
+  .broadband-faq-item > button {
+    font-size: 14px;
+  }
+
+  .broadband-cta h2 {
+    font-size: 43px;
+  }
+
+  .broadband-cta-actions {
+    flex-direction: column;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .broadband-page *,
+  .broadband-page *::before,
+  .broadband-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

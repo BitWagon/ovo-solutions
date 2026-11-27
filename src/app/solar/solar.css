@@ -1,0 +1,470 @@
+
+.solar-page {
+  background: #f5f8f5;
+  color: #14291f;
+  overflow: hidden;
+}
+
+.solar-page * {
+  box-sizing: border-box;
+}
+
+.solar-page a {
+  text-decoration: none;
+}
+
+.section-padding {
+  padding: 110px max(7%, calc((100% - 1340px) / 2));
+}
+
+.solar-hero {
+  min-height: 690px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2200&q=85")
+    center 55% / cover no-repeat;
+  color: white;
+}
+
+.solar-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 37, 25, 0.94) 0%,
+    rgba(7, 37, 25, 0.76) 48%,
+    rgba(7, 37, 25, 0.18) 100%
+  );
+}
+
+.solar-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1150px;
+  padding: 100px 9%;
+}
+
+.solar-eyebrow,
+.solar-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  color: #078253;
+  margin-bottom: 25px;
+}
+
+.solar-eyebrow {
+  color: #b8ead0;
+}
+
+.solar-hero h1 {
+  font-size: clamp(48px, 7.3vw, 100px);
+  line-height: 0.99;
+  letter-spacing: -5px;
+  font-weight: 750;
+  margin: 15px 0 30px;
+}
+
+.solar-hero h1 span,
+.solar-intro h2 span,
+.solar-section-heading h2 span,
+.solar-process h2 span,
+.solar-faq h2 span {
+  color: #aee8c9;
+}
+
+.solar-hero-content > p {
+  max-width: 670px;
+  font-size: 19px;
+  line-height: 1.9;
+  color: #e2eee6;
+  margin-bottom: 35px;
+}
+
+.solar-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.solar-btn-light,
+.solar-btn-outline,
+.solar-cta-button {
+  padding: 17px 28px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-flex;
+  gap: 18px;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.solar-btn-light {
+  background: white;
+  color: #087a52;
+}
+
+.solar-btn-light:hover {
+  background: #b9edcf;
+  transform: translateY(-3px);
+}
+
+.solar-btn-outline {
+  border: 1px solid rgba(255,255,255,.7);
+  color: white;
+}
+
+.solar-btn-outline:hover {
+  background: white;
+  color: #087a52;
+}
+
+.solar-hero-bottom {
+  position: absolute;
+  bottom: 30px;
+  left: 9%;
+  right: 9%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #d5ebdd;
+  font-weight: 700;
+}
+
+.solar-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 100px;
+  background: white;
+}
+
+.solar-intro h2,
+.solar-section-heading h2,
+.solar-process h2,
+.solar-faq h2 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0;
+  color: #14291f;
+}
+
+.solar-intro h2 span,
+.solar-section-heading h2 span,
+.solar-process h2 span,
+.solar-faq h2 span {
+  color: #078253;
+}
+
+.solar-intro-text {
+  padding-top: 35px;
+}
+
+.solar-intro-text p,
+.solar-process-heading > p,
+.solar-faq > div:first-child > p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #63736a;
+  margin-bottom: 20px;
+}
+
+.solar-text-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #078253;
+  color: #078253;
+  font-weight: 700;
+}
+
+.solar-image-section {
+  min-height: 490px;
+  background:
+    linear-gradient(90deg, rgba(9, 44, 29, .94), rgba(9, 44, 29, .15)),
+    url("https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=2000&q=85")
+    center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 90px 9%;
+  color: white;
+}
+
+.solar-image-content {
+  max-width: 650px;
+}
+
+.solar-image-content .solar-label {
+  color: #b8ead0;
+}
+
+.solar-image-content h2 {
+  font-size: clamp(40px, 5.5vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+}
+
+.solar-image-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #e3eee6;
+}
+
+.solar-benefits {
+  background: #f3f7f3;
+}
+
+.solar-section-heading {
+  margin-bottom: 55px;
+}
+
+.solar-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.solar-benefit-card {
+  min-height: 360px;
+  padding: 35px;
+  background: #087e54;
+  color: white;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform .3s ease;
+}
+
+.solar-benefit-card:nth-child(2) {
+  background: #eeeade;
+  color: #14291f;
+}
+
+.solar-benefit-card:nth-child(3) {
+  background: #dcefe4;
+  color: #14291f;
+}
+
+.solar-benefit-card:hover {
+  transform: translateY(-8px);
+}
+
+.solar-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  opacity: .85;
+}
+
+.solar-card-icon {
+  font-size: 36px;
+}
+
+.solar-benefit-card h3 {
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 15px;
+}
+
+.solar-benefit-card p {
+  font-size: 15px;
+  line-height: 1.9;
+  opacity: .85;
+  margin: 0;
+}
+
+.solar-process {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 90px;
+  background: white;
+}
+
+.solar-process-heading > p {
+  margin-top: 25px;
+}
+
+.solar-step {
+  display: grid;
+  grid-template-columns: 55px 1fr 25px;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid #e1e9e2;
+  align-items: start;
+}
+
+.solar-step-number {
+  color: #078253;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.solar-step h3 {
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.solar-step p {
+  color: #6a786f;
+  line-height: 1.8;
+  margin: 0;
+  font-size: 14px;
+}
+
+.solar-step-arrow {
+  color: #078253;
+  font-size: 20px;
+}
+
+.solar-faq {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 100px;
+  background: #eaf3ec;
+}
+
+.solar-faq-list details {
+  border-bottom: 1px solid #cadbd0;
+  padding: 24px 0;
+}
+
+.solar-faq-list summary {
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 700;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.solar-faq-list summary::after {
+  content: "+";
+  color: #078253;
+  font-size: 24px;
+}
+
+.solar-faq-list details[open] summary::after {
+  content: "−";
+}
+
+.solar-faq-list details p {
+  color: #627268;
+  font-size: 15px;
+  line-height: 1.8;
+  padding-top: 10px;
+}
+
+.solar-cta {
+  padding: 110px 20px;
+  background: #087e54;
+  color: white;
+  text-align: center;
+}
+
+.solar-cta .solar-label {
+  color: #b8ead0;
+}
+
+.solar-cta h2 {
+  font-size: clamp(40px, 6vw, 75px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 0 0 20px;
+}
+
+.solar-cta p {
+  color: #d9eee2;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.solar-cta-button {
+  background: white;
+  color: #087e54;
+}
+
+.solar-cta-button:hover {
+  background: #c7efd8;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+  .solar-intro,
+  .solar-process,
+  .solar-faq {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .solar-benefit-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .solar-hero h1 {
+    letter-spacing: -3px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section-padding {
+    padding: 75px 22px;
+  }
+
+  .solar-hero {
+    min-height: 650px;
+  }
+
+  .solar-hero-content {
+    padding: 80px 23px;
+  }
+
+  .solar-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .solar-hero-content > p {
+    font-size: 16px;
+  }
+
+  .solar-hero-bottom {
+    left: 23px;
+    right: 23px;
+    font-size: 8px;
+    gap: 15px;
+  }
+
+  .solar-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solar-benefit-card {
+    min-height: 300px;
+  }
+
+  .solar-image-section {
+    padding: 75px 23px;
+  }
+
+  .solar-cta {
+    padding: 80px 20px;
+  }
+
+  .solar-cta h2 {
+    letter-spacing: -2px;
+  }
+
+  .solar-step {
+    grid-template-columns: 35px 1fr 20px;
+    gap: 12px;
+  }
+}
