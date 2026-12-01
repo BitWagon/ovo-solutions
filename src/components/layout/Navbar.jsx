@@ -5,52 +5,20 @@ import { useState } from "react";
 import Link from "next/link";
 
 const solutions = [
-  {
-    title: "Smarter Energy",
-    description: "Explore better energy choices",
-    href: "/services",
-  },
-  {
-    title: "Solar Solutions",
-    description: "Discover renewable energy",
-    href: "/solar",
-  },
-  {
-    title: "Electricity",
-    description: "Explore electricity options",
-    href: "/electricity",
-  },
-  {
-    title: "Gas",
-    description: "Understand your gas options",
-    href: "/gas",
-  },
-  {
-    title: "Water",
-    description: "Explore water solutions",
-    href: "/water",
-  },
-  {
-    title: "Broadband",
-    description: "Discover connectivity options",
-    href: "/broadband",
-  },
-  {
-    title: "Electric Mobility",
-    description: "Explore EV charging",
-    href: "/ev-charging",
-  },
-  {
-    title: "Energy Efficiency",
-    description: "Make energy work smarter",
-    href: "/energy-efficiency",
-  },
+  { title: "Smarter Energy", description: "Explore better energy choices", href: "/services" },
+  { title: "Solar Solutions", description: "Discover renewable energy", href: "/solar" },
+  { title: "Electricity", description: "Explore electricity options", href: "/electricity" },
+  { title: "Gas", description: "Understand your gas options", href: "/gas" },
+  { title: "Water", description: "Explore water solutions", href: "/water" },
+  { title: "Broadband", description: "Discover connectivity options", href: "/broadband" },
+  { title: "Electric Mobility", description: "Explore EV charging", href: "/ev-charging" },
+  { title: "Energy Efficiency", description: "Make energy work smarter", href: "/energy-efficiency" },
 ];
 
 const insights = [
-  { title: "Renewable Energy", href: "/#insights" },
-  { title: "Smart Technology", href: "/#insights" },
-  { title: "Sustainable Living", href: "/#insights" },
+  { title: "Renewable Energy", href: "/insights" },
+  { title: "Smart Technology", href: "/insights" },
+  { title: "Sustainable Living", href: "/insights" },
 ];
 
 export default function Navbar() {
@@ -76,7 +44,7 @@ export default function Navbar() {
             GOOD ENERGY. SMARTER CHOICES. A BETTER TOMORROW.
           </span>
 
-          <Link href="/#about" onClick={closeMenus}>
+          <Link href="/about" onClick={closeMenus}>
             Discover our approach <span>↗</span>
           </Link>
         </div>
@@ -90,7 +58,7 @@ export default function Navbar() {
             className="evergreen-brand"
             aria-label="Evergreen home"
             onClick={closeMenus}
-          >
+            >
             <span className="evergreen-brand-symbol">e</span>
 
             <span className="evergreen-brand-text">
@@ -121,7 +89,6 @@ export default function Navbar() {
             {/* SOLUTIONS DROPDOWN */}
 
             <div className="evergreen-nav-item">
-
               <button
                 type="button"
                 className="evergreen-nav-link"
@@ -145,7 +112,6 @@ export default function Navbar() {
                 </div>
 
                 <div className="evergreen-dropdown-grid">
-
                   {solutions.map((item) => (
                     <Link
                       href={item.href}
@@ -161,15 +127,14 @@ export default function Navbar() {
                       <span className="dropdown-arrow">↗</span>
                     </Link>
                   ))}
-
                 </div>
               </div>
             </div>
 
-            {/* ABOUT */}
+            {/* ABOUT US */}
 
             <Link
-              href="/#about"
+              href="/about"
               className="evergreen-nav-link"
               onClick={closeMenus}
             >
@@ -179,7 +144,7 @@ export default function Navbar() {
             {/* WHY EVERGREEN */}
 
             <Link
-              href="/#difference"
+              href="/why-evergreen"
               className="evergreen-nav-link"
               onClick={closeMenus}
             >
@@ -189,7 +154,6 @@ export default function Navbar() {
             {/* INSIGHTS DROPDOWN */}
 
             <div className="evergreen-nav-item">
-
               <button
                 type="button"
                 className="evergreen-nav-link"
@@ -225,31 +189,29 @@ export default function Navbar() {
                     <span>↗</span>
                   </Link>
                 ))}
-
               </div>
             </div>
 
             {/* MOBILE CONTACT */}
 
             <Link
-              href="/#contact"
-              className="evergreen-mobile-contact"
-              onClick={closeMenus}
-            >
-              Let's talk ↗
-            </Link>
-
+                href="/contact"
+                className="evergreen-mobile-contact"
+                onClick={closeMenus}
+                >
+                Let's talk ↗
+                </Link>
           </nav>
 
           {/* DESKTOP CONTACT */}
 
           <Link
-            href="/#contact"
-            className="evergreen-nav-cta"
-            onClick={closeMenus}
-          >
-            Let's talk <span>↗</span>
-          </Link>
+                href="/contact"
+                className="evergreen-nav-cta"
+                onClick={closeMenus}
+                >
+                Let's talk <span>↗</span>
+                </Link>
 
         </div>
       </header>
