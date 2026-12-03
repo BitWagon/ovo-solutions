@@ -1,7 +1,9 @@
 
 import "./globals.css";
 import "../components/layout/Navbar.css";
+
 import Navbar from "../components/layout/Navbar";
+import Footer from "../components/layout/Footer";
 
 export const metadata = {
   title: "Evergreen | Energy & Solutions",
@@ -15,6 +17,7 @@ export default function RootLayout({ children }) {
       <body>
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
