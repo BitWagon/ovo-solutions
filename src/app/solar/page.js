@@ -77,7 +77,7 @@ export default function SolarPage() {
             </Link>
 
             <Link href="/#about" className="solar-btn-outline">
-              Discover Evergreen
+              Discover OVO Solutions
             </Link>
           </div>
         </div>
@@ -108,7 +108,7 @@ export default function SolarPage() {
           </p>
 
           <p>
-            At Evergreen, we help you explore your options
+            At OVO Solutions, we help you explore your options
             with clear information and a straightforward
             approach to making informed decisions.
           </p>
@@ -234,7 +234,7 @@ export default function SolarPage() {
           <details>
             <summary>Where can I learn more?</summary>
             <p>
-              Contact Evergreen to discuss your questions
+              Contact OVO Solutions to discuss your questions
               and explore the information available for
               your circumstances.
             </p>

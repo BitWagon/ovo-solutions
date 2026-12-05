@@ -56,13 +56,13 @@ export default function Navbar() {
           <Link
             href="/"
             className="evergreen-brand"
-            aria-label="Evergreen home"
+            aria-label="OVO Solutions home"
             onClick={closeMenus}
             >
-            <span className="evergreen-brand-symbol">e</span>
+            <span className="evergreen-brand-symbol">O</span>
 
             <span className="evergreen-brand-text">
-              EVERGREEN
+              OVO SOLUTIONS
               <small>ENERGY &amp; SOLUTIONS</small>
             </span>
           </Link>
@@ -148,7 +148,7 @@ export default function Navbar() {
               className="evergreen-nav-link"
               onClick={closeMenus}
             >
-              Why Evergreen
+              Why OVO Solutions
             </Link>
 
             {/* INSIGHTS DROPDOWN */}

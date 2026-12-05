@@ -131,7 +131,7 @@ export default function BroadbandPage() {
             </p>
 
             <p>
-              Evergreen helps you explore connectivity options and
+              OVO Solutions helps you explore connectivity options and
               understand what may be suitable for your requirements.
             </p>
 
@@ -199,7 +199,7 @@ export default function BroadbandPage() {
           <div className="broadband-feature-image">
             <div className="broadband-image-label">
               <span>CONNECTED LIVING</span>
-              <span>EVERGREEN</span>
+              <span>OVO SOLUTIONS</span>
             </div>
           </div>
 

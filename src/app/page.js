@@ -81,10 +81,10 @@ export default function HomePage() {
       {/* Navigation */}
       <header className="site-header">
         <div className="nav-container">
-          <a href="#" className="brand" aria-label="Evergreen home">
-            <span className="brand-symbol">e</span>
+          <a href="#" className="brand" aria-label="OVO Solutions home">
+            <span className="brand-symbol">O</span>
             <span>
-              EVERGREEN
+              	OVO SOLUTIONS
               <small>ENERGY & SOLUTIONS</small>
             </span>
           </a>
@@ -101,7 +101,7 @@ export default function HomePage() {
           <nav className={menuOpen ? "nav-links open" : "nav-links"}>
             <a href="#services" onClick={closeMenu}>Our solutions</a>
             <a href="#about" onClick={closeMenu}>About us</a>
-            <a href="#difference" onClick={closeMenu}>Why Evergreen</a>
+            <a href="#difference" onClick={closeMenu}>Why OVO Solutions</a>
             <a href="#insights" onClick={closeMenu}>Insights</a>
           </nav>
 
@@ -261,7 +261,7 @@ export default function HomePage() {
         <div className="difference-content">
           <div className="eyebrow">
             <span className="eyebrow-line" />
-            WHY EVERGREEN
+            WHY OVO SOLUTIONS
           </div>
 
           <h2>
@@ -321,8 +321,8 @@ export default function HomePage() {
           <span className="decoration-circle circle-one" />
           <span className="decoration-circle circle-two" />
           <span className="decoration-circle circle-three" />
-          <div className="decoration-center">e</div>
-          <span className="decoration-caption">A GREENER TOMORROW</span>
+          <div className="decoration-center">O</div>
+          <span className="decoration-caption">A OVO TOMORROW</span>
         </div>
       </section>
 
@@ -416,9 +416,9 @@ export default function HomePage() {
         <div className="footer-main">
           <div className="footer-brand-column">
             <a href="#" className="brand footer-brand">
-              <span className="brand-symbol">e</span>
+              <span className="brand-symbol">O</span>
               <span>
-                EVERGREEN
+                OVO SOLUTIONS
                 <small>ENERGY & SOLUTIONS</small>
               </span>
             </a>
@@ -433,7 +433,7 @@ export default function HomePage() {
             <h4>EXPLORE</h4>
             <a href="#services">Our solutions</a>
             <a href="#about">About us</a>
-            <a href="#difference">Why Evergreen</a>
+            <a href="#difference">Why OVO Solutions</a>
             <a href="#insights">Insights</a>
           </div>
 
@@ -454,7 +454,7 @@ export default function HomePage() {
         </div>
 
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} EVERGREEN. ALL RIGHTS RESERVED.</span>
+          <span>© {new Date().getFullYear()} OVO SOLUTIONS. ALL RIGHTS RESERVED.</span>
           <span>MADE FOR A BETTER TOMORROW. ✳</span>
           <a href="#">BACK TO TOP ↑</a>
         </div>

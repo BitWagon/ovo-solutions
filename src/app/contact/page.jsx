@@ -9,7 +9,7 @@ const contactOptions = [
   {
     number: "01",
     title: "General enquiries",
-    description: "Questions about Evergreen and our approach.",
+    description: "Questions about OVO Solutions and our approach.",
     icon: "✳",
   },
   {
@@ -74,7 +74,7 @@ export default function ContactPage() {
           </p>
 
           <div className="contact-hero-bottom">
-            <span>EVERGREEN ENERGY & SOLUTIONS</span>
+            <span>OVO SOLUTIONS</span>
             <span>YOUR NEXT STEP STARTS HERE ↓</span>
           </div>
         </div>

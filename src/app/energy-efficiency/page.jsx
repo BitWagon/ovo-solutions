@@ -85,9 +85,9 @@ const faqs = [
       "Yes. Businesses can review lighting, heating, equipment, building controls and everyday energy-use practices to identify opportunities for improvement.",
   },
   {
-    question: "Does Evergreen provide energy installations?",
+    question: "Does OVO Solutions provide energy installations?",
     answer:
-      "Evergreen is an energy and solutions information and enquiry platform. We help visitors explore available options. Any installation or supply service is subject to the relevant provider and agreement.",
+      "OVO Solutions is an energy and solutions information and enquiry platform. We help visitors explore available options. Any installation or supply service is subject to the relevant provider and agreement.",
   },
 ];
 

@@ -83,7 +83,7 @@ export default function WhyEvergreenPage() {
         <div className="why-container why-hero-content">
           <span className="why-eyebrow">
             <span className="why-eyebrow-line" />
-            THE EVERGREEN DIFFERENCE
+            THE OVO SOLUTIONS DIFFERENCE
           </span>
 
           <h1>
@@ -121,7 +121,7 @@ export default function WhyEvergreenPage() {
         <div className="why-container why-intro-grid">
           <div>
             <span className="why-label">
-              WHY EVERGREEN
+              WHY OVO SOLUTIONS
             </span>
 
             <h2>
@@ -141,7 +141,7 @@ export default function WhyEvergreenPage() {
             </p>
 
             <p>
-              At Evergreen Energy &amp; Solutions, we believe
+              At OVO Solutions, we believe
               that better decisions begin with better
               information. Our aim is to make exploring
               different solutions simpler and more accessible.
@@ -155,7 +155,7 @@ export default function WhyEvergreenPage() {
             </p>
 
             <Link href="/about" className="why-text-link">
-              Discover more about Evergreen <span>↗</span>
+              Discover more about OVO Solutions <span>↗</span>
             </Link>
           </div>
         </div>
@@ -276,7 +276,7 @@ export default function WhyEvergreenPage() {
           <div className="why-sustainability-image">
             <div className="why-image-caption">
               <span>ENERGY FOR TOMORROW</span>
-              <span>EVERGREEN</span>
+              <span>OVO SOLUTIONS</span>
             </div>
           </div>
         </div>
@@ -343,7 +343,7 @@ export default function WhyEvergreenPage() {
 
           <p>
             Have a question or want to explore your options?
-            Start a conversation with Evergreen.
+            Start a conversation with OVO Solutions.
           </p>
 
           <Link href="/#contact" className="why-cta-button">

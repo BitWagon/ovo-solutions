@@ -69,9 +69,9 @@ const faqs = [
       "Yes. You can tell us about both your gas and electricity requirements when making an enquiry.",
   },
   {
-    question: "Does Evergreen supply gas directly?",
+    question: "Does OVO Solutions supply gas directly?",
     answer:
-      "Evergreen is an energy solutions information and enquiry platform. We help visitors explore options and do not claim to be a gas supplier or network operator.",
+      "OVO Solutions is an energy solutions information and enquiry platform. We help visitors explore options and do not claim to be a gas supplier or network operator.",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function GasPage() {
             </Link>
 
             <Link href="/#about" className="gas-text-link">
-              Discover Evergreen <span>↗</span>
+              Discover OVO Solutions <span>↗</span>
             </Link>
           </div>
 
@@ -152,7 +152,7 @@ export default function GasPage() {
             </p>
 
             <p>
-              Evergreen brings useful information together
+              OVO Solutions brings useful information together
               to help households and businesses explore
               solutions that suit their individual needs.
             </p>
@@ -218,7 +218,7 @@ export default function GasPage() {
 
           <div className="gas-feature-image">
             <div className="gas-image-caption">
-              <span>EVERGREEN ENERGY</span>
+              <span>OVO SOLUTIONS</span>
               <strong>Comfort meets informed choices.</strong>
             </div>
           </div>
@@ -331,7 +331,7 @@ export default function GasPage() {
           </div>
 
           <div className="gas-sustainability-mark">
-            <span>e</span>
+            <span>O</span>
             <small>ENERGY & SOLUTIONS</small>
           </div>
 
@@ -405,7 +405,7 @@ export default function GasPage() {
 
             <p>
               Tell us what you need and explore
-              your options with Evergreen.
+              your options with OVO Solutions.
             </p>
           </div>
 

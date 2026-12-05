@@ -82,7 +82,7 @@ const benefits = [
 
 const faqs = [
   {
-    question: "What services can I explore with Evergreen?",
+    question: "What services can I explore with OVO Solutions?",
     answer:
       "You can explore electricity, gas, solar energy, water, broadband, electric vehicle charging and energy efficiency information.",
   },
@@ -92,9 +92,9 @@ const faqs = [
       "Yes. You can tell us about multiple requirements through our contact or enquiry form.",
   },
   {
-    question: "Does Evergreen directly supply energy?",
+    question: "Does OVO Solutions directly supply energy?",
     answer:
-      "Evergreen is an energy and solutions information and enquiry platform. We are not an energy supplier or network operator. Any service arrangements are subject to the relevant provider.",
+      "OVO Solutions is an energy and solutions information and enquiry platform. We are not an energy supplier or network operator. Any service arrangements are subject to the relevant provider.",
   },
   {
     question: "Are the services available for businesses?",
@@ -102,9 +102,9 @@ const faqs = [
       "Our website is designed to help both households and businesses explore relevant energy, technology and connectivity information.",
   },
   {
-    question: "How can I contact Evergreen?",
+    question: "How can I contact OVO Solutions?",
     answer:
-      "Visit our contact section and send us your enquiry. Include the service you are interested in so we can better understand your requirements.",
+      "Visit our contact section and send us your enquiry. Include the service you are interested in so we can better understand your requirements."
   },
 ];
 
@@ -120,7 +120,7 @@ export default function ServicesPage() {
         <div className="services-container services-hero-content">
           <div className="services-eyebrow services-light-eyebrow">
             <span />
-            EXPLORE EVERGREEN SOLUTIONS
+            EXPLORE OVO SOLUTIONS
           </div>
 
           <h1>
@@ -144,7 +144,7 @@ export default function ServicesPage() {
             </Link>
 
             <Link href="/about" className="services-hero-link">
-              Discover Evergreen <span>↗</span>
+              Discover OVO Solutions <span>↗</span>
             </Link>
           </div>
 
@@ -186,7 +186,7 @@ export default function ServicesPage() {
             </p>
 
             <p>
-              Evergreen brings useful information together
+              OVO Solutions brings useful information together
               across a range of services, helping you explore
               possibilities and take your next step with
               greater clarity.
@@ -267,7 +267,7 @@ export default function ServicesPage() {
 
           <div className="services-feature-image">
             <div className="services-image-caption">
-              <span>THE EVERGREEN APPROACH</span>
+              <span>THE OVO SOLUTIONS APPROACH</span>
               <strong>
                 Better understanding.
                 Brighter possibilities.
@@ -279,7 +279,7 @@ export default function ServicesPage() {
 
             <div className="services-eyebrow">
               <span />
-              WHY EXPLORE WITH EVERGREEN?
+              WHY EXPLORE WITH OVO SOLUTIONS?
             </div>
 
             <h2>
@@ -312,7 +312,7 @@ export default function ServicesPage() {
               href="/why-evergreen"
               className="services-button services-button-green"
             >
-              Why Evergreen <span>↗</span>
+              Why OVO Solutions <span>↗</span>
             </Link>
 
           </div>
@@ -363,7 +363,7 @@ export default function ServicesPage() {
               <div />
               <h3>Make an enquiry</h3>
               <p>
-                Contact Evergreen and tell us more about
+                Contact OVO Solutions and tell us more about
                 the solutions you would like to explore.
               </p>
             </article>
@@ -403,7 +403,7 @@ export default function ServicesPage() {
           </div>
 
           <div className="services-future-mark">
-            <span>e</span>
+            <span>O</span>
             <small>ENERGY & SOLUTIONS</small>
           </div>
 
@@ -428,7 +428,7 @@ export default function ServicesPage() {
 
             <p>
               Find answers to common questions about
-              exploring services with Evergreen.
+              exploring services with OVO Solutions.
             </p>
 
             <Link
@@ -477,7 +477,7 @@ export default function ServicesPage() {
 
             <p>
               Have a question or want to explore your options?
-              Get in touch with Evergreen.
+              Get in touch with OVO Solutions.
             </p>
           </div>
 

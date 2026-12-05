@@ -64,9 +64,9 @@ const faqs = [
       "Review your electricity usage, unit rates, standing charges, contract terms and any additional fees. Always check the complete terms before choosing an arrangement.",
   },
   {
-    question: "Can I ask Evergreen for help?",
+    question: "Can I ask OVO Solutions for help?",
     answer:
-      "Yes. You can contact Evergreen with your enquiry. We can help you understand the information you need to consider your available options.",
+      "Yes. You can contact OVO Solutions with your enquiry. We can help you understand the information you need to consider your available options.",
   },
 ];
 
@@ -113,7 +113,7 @@ export default function ElectricityPage() {
         </div>
 
         <div className="electricity-hero-bottom">
-          <span>EVERGREEN ENERGY &amp; SOLUTIONS</span>
+          <span>OVO SOLUTIONS</span>
           <span>01 / ELECTRICITY</span>
         </div>
       </section>
@@ -143,7 +143,7 @@ export default function ElectricityPage() {
             </p>
 
             <p>
-              Evergreen helps you explore important considerations, discover
+              OVO Solutions helps you explore important considerations, discover
               energy possibilities and make more informed decisions for your
               home or business.
             </p>
@@ -161,7 +161,7 @@ export default function ElectricityPage() {
           <div className="electricity-section-heading">
             <div>
               <div className="electricity-eyebrow electricity-eyebrow-green">
-                WHY EXPLORE WITH EVERGREEN
+                WHY EXPLORE WITH OVO SOLUTIONS
               </div>
 
               <h2>
@@ -242,7 +242,7 @@ export default function ElectricityPage() {
 
             <p>
               A straightforward way to start exploring electricity
-              possibilities with Evergreen.
+              possibilities with OVO Solutions.
             </p>
           </div>
 
@@ -280,7 +280,7 @@ export default function ElectricityPage() {
 
             <p>
               Have questions about electricity options? Start a conversation
-              with Evergreen.
+              with OVO Solutions.
             </p>
           </div>
 
@@ -340,7 +340,7 @@ export default function ElectricityPage() {
             <span className="electricity-footer-logo">e</span>
 
             <span>
-              EVERGREEN
+              OVO SOLUTIONS
               <small>ENERGY &amp; SOLUTIONS</small>
             </span>
           </Link>
@@ -358,7 +358,7 @@ export default function ElectricityPage() {
           </div>
 
           <div className="electricity-footer-bottom">
-            <span>© 2026 EVERGREEN. ALL RIGHTS RESERVED.</span>
+            <span>© 2026 OVO SOLUTIONS. ALL RIGHTS RESERVED.</span>
             <Link href="/">BACK TO HOME ↑</Link>
           </div>
         </div>

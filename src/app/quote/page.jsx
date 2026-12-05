@@ -69,7 +69,7 @@ export default function QuotePage() {
           </p>
 
           <div className="quote-hero-bottom">
-            <span>EVERGREEN ENERGY &amp; SOLUTIONS</span>
+            <span>OVO SOLUTIONS</span>
             <span>LET'S EXPLORE YOUR OPTIONS ↓</span>
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function QuotePage() {
               <span>03</span>
               <div>
                 <h3>Explore your options</h3>
-                <p>Take the next step with Evergreen.</p>
+                <p>Take the next step with OVO Solutions.</p>
               </div>
             </div>
           </aside>
@@ -167,7 +167,7 @@ export default function QuotePage() {
                 </button>
 
                 <Link href="/contact">
-                  Contact Evergreen instead ↗
+                  Contact OVO Solutions instead ↗
                 </Link>
               </div>
             ) : (
@@ -346,7 +346,7 @@ export default function QuotePage() {
           </h2>
 
           <p>
-            Get in touch with Evergreen and discover
+            Get in touch with OVO Solutions and discover
             a clearer way forward.
           </p>
 

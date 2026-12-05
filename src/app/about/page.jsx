@@ -60,7 +60,7 @@ export default function AboutPage() {
         <div className="about-container about-hero-content">
           <span className="about-eyebrow">
             <span className="about-eyebrow-line" />
-            GET TO KNOW EVERGREEN
+            GET TO KNOW OVO SOLUTIONS
           </span>
 
           <h1>
@@ -70,7 +70,7 @@ export default function AboutPage() {
           </h1>
 
           <p>
-            Discover Evergreen Energy & Solutions and our approach
+            Discover OVO Solutions and our approach
             to smarter choices, better information and a more
             sustainable tomorrow.
           </p>
@@ -102,7 +102,7 @@ export default function AboutPage() {
 
           <div className="about-intro-copy">
             <p>
-              At Evergreen Energy & Solutions, we believe a better
+              At OVO Solutions, we believe a better
               future starts with better information and smarter
               decisions.
             </p>

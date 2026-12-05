@@ -18,9 +18,9 @@ const categories = [
 const questions = [
   {
     category: "Energy",
-    question: "What services does Evergreen offer?",
+    question: "What services does OVO Solutions offer?",
     answer:
-      "Evergreen Energy & Solutions provides information and guidance across energy, technology and connectivity solutions, helping homes and businesses explore available options.",
+      "OVO Solutions provides information and guidance across energy, technology and connectivity solutions, helping homes and businesses explore available options.",
   },
   {
     category: "Energy",
@@ -141,7 +141,7 @@ export default function FAQPage() {
         </div>
 
         <div className="faq-hero-bottom">
-          <span>EVERGREEN SUPPORT</span>
+          <span>OVO SOLUTIONS SUPPORT</span>
           <span>QUESTIONS & ANSWERS</span>
         </div>
       </section>

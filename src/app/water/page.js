@@ -149,7 +149,7 @@ export default function WaterPage() {
             </p>
 
             <p>
-              At Evergreen, we make it easier to explore relevant
+              At OVO Solutions, we make it easier to explore relevant
               information, understand available options and take
               your next step with clarity.
             </p>
@@ -216,7 +216,7 @@ export default function WaterPage() {
         <div className="water-container water-feature-grid">
           <div className="water-feature-image">
             <div className="water-image-label">
-              <span>EVERGREEN</span>
+              <span>OVO SOLUTIONS</span>
               <span>THINK RESPONSIBLY</span>
             </div>
           </div>

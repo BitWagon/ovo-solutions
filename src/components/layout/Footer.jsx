@@ -19,9 +19,9 @@ export default function Footer() {
       <div className="evergreen-footer-main">
         <div className="evergreen-footer-brand">
           <Link href="/" className="evergreen-footer-logo">
-            <span className="evergreen-footer-symbol">e</span>
+            <span className="evergreen-footer-symbol">O</span>
             <span>
-              EVERGREEN
+              OVO SOLUTIONS
               <small>ENERGY &amp; SOLUTIONS</small>
             </span>
           </Link>
@@ -40,7 +40,7 @@ export default function Footer() {
           <h3>EXPLORE</h3>
           <Link href="/">Home</Link>
           <Link href="/about">About Us</Link>
-          <Link href="/why-evergreen">Why Evergreen</Link>
+          <Link href="/why-evergreen">Why OVO Solutions</Link>
           <Link href="/insights">Insights</Link>
           <Link href="/faq">FAQs</Link>
         </div>
@@ -67,7 +67,7 @@ export default function Footer() {
 
       <div className="evergreen-footer-bottom">
         <p>
-          © {new Date().getFullYear()} Evergreen Energy &amp; Solutions.
+          © {new Date().getFullYear()} OVO Solutions.
           All rights reserved.
         </p>
 
