@@ -27,6 +27,8 @@ export default function QuotePage() {
   });
 
   const [status, setStatus] = useState("");
+  const [errorMessage, setErrorMessage] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   function handleChange(event) {
     const { name, value } = event.target;
@@ -37,16 +39,45 @@ export default function QuotePage() {
     }));
   }
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault();
 
-    // The quote API will be connected in the next development step.
-    setStatus("ready");
+    setStatus("");
+    setErrorMessage("");
+    setIsSubmitting(true);
+
+    try {
+      const response = await fetch("/api/quote", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(form),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.message || "Unable to submit your enquiry."
+        );
+      }
+
+      setStatus("success");
+    } catch (error) {
+      console.error("Quote submission error:", error);
+
+      setErrorMessage(
+        error.message ||
+          "Something went wrong. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
     <main className="quote-page">
-      {/* HERO */}
       <section className="quote-hero">
         <div className="quote-hero-overlay" />
 
@@ -75,7 +106,6 @@ export default function QuotePage() {
         </div>
       </section>
 
-      {/* INTRODUCTION */}
       <section className="quote-intro">
         <div className="quote-container quote-intro-grid">
           <div>
@@ -100,7 +130,6 @@ export default function QuotePage() {
         </div>
       </section>
 
-      {/* QUOTE FORM */}
       <section className="quote-form-section">
         <div className="quote-container quote-form-layout">
           <aside className="quote-form-sidebar">
@@ -146,28 +175,39 @@ export default function QuotePage() {
           </aside>
 
           <div className="quote-form-card">
-            {status === "ready" ? (
+            {status === "success" ? (
               <div className="quote-success">
                 <span className="quote-success-icon">✓</span>
 
-                <h2>Your details are ready.</h2>
+                <h2>Thank you for your enquiry!</h2>
 
                 <p>
-                  The quote form has passed its frontend
-                  validation. Your enquiry has not yet
-                  been sent because the quote submission
-                  API still needs to be connected.
+                  Your quote request has been submitted
+                  successfully. Our team has received your
+                  details.
                 </p>
 
                 <button
                   type="button"
-                  onClick={() => setStatus("")}
+                  onClick={() => {
+                    setForm({
+                      service: "",
+                      customerType: "Home",
+                      postcode: "",
+                      name: "",
+                      email: "",
+                      phone: "",
+                      message: "",
+                    });
+                    setStatus("");
+                    setErrorMessage("");
+                  }}
                 >
-                  Edit your details
+                  Submit another enquiry
                 </button>
 
                 <Link href="/contact">
-                  Contact OVO Solutions instead ↗
+                  Contact OVO Solutions ↗
                 </Link>
               </div>
             ) : (
@@ -204,11 +244,13 @@ export default function QuotePage() {
                   <label>Are you enquiring for?</label>
 
                   <div className="quote-choice-group">
-                    <label className={
-                      form.customerType === "Home"
-                        ? "quote-choice active"
-                        : "quote-choice"
-                    }>
+                    <label
+                      className={
+                        form.customerType === "Home"
+                          ? "quote-choice active"
+                          : "quote-choice"
+                      }
+                    >
                       <input
                         type="radio"
                         name="customerType"
@@ -219,11 +261,13 @@ export default function QuotePage() {
                       Home
                     </label>
 
-                    <label className={
-                      form.customerType === "Business"
-                        ? "quote-choice active"
-                        : "quote-choice"
-                    }>
+                    <label
+                      className={
+                        form.customerType === "Business"
+                          ? "quote-choice active"
+                          : "quote-choice"
+                      }
+                    >
                       <input
                         type="radio"
                         name="customerType"
@@ -237,9 +281,7 @@ export default function QuotePage() {
                 </div>
 
                 <div className="quote-field">
-                  <label htmlFor="postcode">
-                    Postcode *
-                  </label>
+                  <label htmlFor="postcode">Postcode *</label>
 
                   <input
                     id="postcode"
@@ -314,11 +356,27 @@ export default function QuotePage() {
                   </div>
                 </div>
 
+                {errorMessage && (
+                  <p
+                    role="alert"
+                    style={{
+                      color: "#c62828",
+                      marginTop: "12px",
+                    }}
+                  >
+                    {errorMessage}
+                  </p>
+                )}
+
                 <button
                   type="submit"
                   className="quote-submit-button"
+                  disabled={isSubmitting}
                 >
-                  Continue your enquiry <span>↗</span>
+                  {isSubmitting
+                    ? "Submitting..."
+                    : "Continue your enquiry"}
+                  <span>{isSubmitting ? "..." : "↗"}</span>
                 </button>
 
                 <p className="quote-disclaimer">
@@ -331,7 +389,6 @@ export default function QuotePage() {
         </div>
       </section>
 
-      {/* FINAL CTA */}
       <section className="quote-final">
         <div className="quote-container">
           <div className="quote-eyebrow quote-light">

@@ -36,23 +36,55 @@ export default function ContactPage() {
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
 
   function handleChange(e) {
-    setForm({ ...form, [e.target.name]: e.target.value });
+    setForm((previous) => ({
+      ...previous,
+      [e.target.name]: e.target.value,
+    }));
   }
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
 
-    // Frontend form is ready.
-    // Connect this to your contact API before production.
-    setSubmitted(true);
+    setIsSubmitting(true);
+    setErrorMessage("");
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(form),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.message || "Unable to send your enquiry."
+        );
+      }
+
+      setSubmitted(true);
+    } catch (error) {
+      console.error("Contact form error:", error);
+
+      setErrorMessage(
+        error.message ||
+          "Something went wrong. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
     <main className="contact-page">
 
-      {/* HERO */}
       <section className="contact-hero">
         <div className="contact-hero-overlay" />
 
@@ -80,7 +112,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* INTRO */}
       <section className="contact-intro">
         <div className="contact-container contact-intro-grid">
           <div>
@@ -104,7 +135,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* CONTACT OPTIONS */}
       <section className="contact-options">
         <div className="contact-container">
           <div className="contact-options-grid">
@@ -127,7 +157,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* CONTACT FORM */}
       <section className="contact-form-section">
         <div className="contact-container contact-form-grid">
 
@@ -165,17 +194,30 @@ export default function ContactPage() {
             {submitted ? (
               <div className="contact-success">
                 <span>✓</span>
+
                 <h3>Thank you for your enquiry.</h3>
+
                 <p>
-                  Your form has passed the frontend validation.
-                  The contact API still needs to be connected
-                  before messages can be delivered.
+                  Your enquiry has been submitted successfully.
+                  Our system has received your details.
                 </p>
+
                 <button
                   type="button"
-                  onClick={() => setSubmitted(false)}
+                  onClick={() => {
+                    setForm({
+                      name: "",
+                      email: "",
+                      phone: "",
+                      subject: "General enquiry",
+                      message: "",
+                    });
+
+                    setSubmitted(false);
+                    setErrorMessage("");
+                  }}
                 >
-                  Back to form
+                  Send another enquiry
                 </button>
               </div>
             ) : (
@@ -194,6 +236,7 @@ export default function ContactPage() {
                       placeholder="Your full name"
                       value={form.name}
                       onChange={handleChange}
+                      maxLength={100}
                       required
                     />
                   </label>
@@ -206,6 +249,7 @@ export default function ContactPage() {
                       placeholder="you@example.com"
                       value={form.email}
                       onChange={handleChange}
+                      maxLength={254}
                       required
                     />
                   </label>
@@ -218,6 +262,7 @@ export default function ContactPage() {
                       placeholder="Your phone number"
                       value={form.phone}
                       onChange={handleChange}
+                      maxLength={30}
                     />
                   </label>
 
@@ -249,16 +294,33 @@ export default function ContactPage() {
                       placeholder="Tell us a little about what you need..."
                       value={form.message}
                       onChange={handleChange}
+                      maxLength={5000}
                       required
                     />
                   </label>
                 </div>
 
+                {errorMessage && (
+                  <p
+                    role="alert"
+                    style={{
+                      color: "#c62828",
+                      marginTop: "12px",
+                    }}
+                  >
+                    {errorMessage}
+                  </p>
+                )}
+
                 <button
                   type="submit"
                   className="contact-submit-button"
+                  disabled={isSubmitting}
                 >
-                  Send your enquiry <span>↗</span>
+                  {isSubmitting
+                    ? "Sending..."
+                    : "Send your enquiry"}
+                  <span>{isSubmitting ? "..." : "↗"}</span>
                 </button>
 
                 <p className="contact-form-disclaimer">
@@ -271,7 +333,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* FINAL CTA */}
       <section className="contact-final">
         <div className="contact-container">
           <div className="contact-eyebrow contact-light">

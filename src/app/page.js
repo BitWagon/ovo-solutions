@@ -322,7 +322,7 @@ export default function HomePage() {
           <span className="decoration-circle circle-two" />
           <span className="decoration-circle circle-three" />
           <div className="decoration-center">O</div>
-          <span className="decoration-caption">A OVO TOMORROW</span>
+          <span className="decoration-caption">A BRIGHTER OVO TOMORROW</span>
         </div>
       </section>
 
